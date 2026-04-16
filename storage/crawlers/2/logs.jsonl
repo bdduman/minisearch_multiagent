@@ -1,0 +1,2 @@
+{"ts": "20:38:38", "event": "crawling", "url": "https://www.wikipedia.org", "origin": "https://www.wikipedia.org", "depth": 0, "title": "", "error": ""}
+{"ts": "20:38:38", "event": "indexed", "url": "https://www.wikipedia.org", "origin": "https://www.wikipedia.org", "depth": 0, "title": "Wikipedia", "error": ""}
